@@ -1,0 +1,13 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (KURSA4(2 kurs OOP).vcxproj, Kursovoy(2 kurs OOP).vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  common.cpp
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\common.cpp(150,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\common.cpp(299,62): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\common.cpp(379,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\common.cpp(456,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\common.cpp(480,72): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\common.cpp(1501,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  user.cpp
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\user.cpp(24,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\KURSA4(2 kurs OOP)\user.cpp(73,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...
+  KURSA4(2 kurs OOP).vcxproj -> C:\Users\p1707\OneDrive\Рабочий стол\main.cpp\KURSA4(2 kurs OOP)\x64\Debug\kursovoy.exe
